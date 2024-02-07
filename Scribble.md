@@ -1,4 +1,4 @@
-
+For Scribble's official documentation, click [here](https://www.jujuadams.com/Scribble).
 
 | Formatting tag       | Behaviour                                                                                                                         |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
@@ -9,7 +9,7 @@
 | [region,<name>]       | Creates a region of text that can be detected later. Useful for tooltips and hyperlinks                                            |
 | [/region]             | Ends a region                                                                                                                      |
   
-**COLOUR AND ALPHA**
+## COLOUR AND ALPHA
 
 | Formatting tag       | Behaviour                                                                                                                         |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
@@ -20,7 +20,7 @@
 | [alpha,<value>]       | Sets the alpha blending value for the following text. A value from 0 to 1 should be used, with 0 being invisible and 1 being fully visible |
 | [/alpha]              | Resets the alpha value to 1, fully visible                                                                                        |
 
-**SPRITES, SURFACES, SOUNDS**
+## SPRITES, SURFACES, SOUNDS
 
 | Formatting tag       | Behaviour                                                                                                                         |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
@@ -30,7 +30,7 @@
 | [surface,<surfaceID>] | Insert surface with the associated index                                                                                          |
 | [<name of sound>]     | Insert sound playback event. Sounds will only be played when using Scribble’s typewriter feature                                  |
 
-**ALIGNMENT**
+## ALIGNMENT
 
 | Formatting tag       | Behaviour                                                                                                                         |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
@@ -46,7 +46,7 @@
 | [l2r]                 | Provides a hint at the direction of text. Useful at the start of strings or adjacent to punctuation to fix minor issues in text layout |
 | [r2l]                 | Provides a hint at the direction of text. Useful at the start of strings or adjacent to punctuation to fix minor issues in text layout |
 
-**TYPEWRITER CONTROL**
+## TYPEWRITER CONTROL
 
 | Formatting tag       | Behaviour                                                                                                                         |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
@@ -59,7 +59,7 @@
 | [typistSound,...]     | Sets the sound of the typewriter by replicating the behaviour of the .sound() typist                                              |
 | [typistSoundPerChar,...] | Sets the sound of the typewriter by replicating the behaviour of the .sound_per_char() method                                    |
 
-**EFFECTS**
+## EFFECTS
 
 | Formatting tag       | Behaviour                                                                                                                         |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
