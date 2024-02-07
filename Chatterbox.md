@@ -1,4 +1,4 @@
-## Chatterbox Functions 
+## Custom Functions 
 
 We have a number of custom functions that can be called within the Yarn files.
 Here's a list with all of them:
