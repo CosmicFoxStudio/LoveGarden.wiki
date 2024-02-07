@@ -1,0 +1,136 @@
+## Main Structure
+
+Every yarn file must end with .yarn.
+  
+The content of the file is filled with nodes.
+  
+Below is the template for a node:
+```
+title: 
+---
+(Dialogue lines 1)
+(Dialogue lines 2)
+(Dialogue lines 3)
+(Dialogue lines 4)
+(etc...)
+===
+```
+The file can contain multiple nodes.
+  
+There are a couple special titles, used only for redirecting with the `<<jump>>` command. They are:
+- Morning
+- Noon
+- Afternoon
+- Night
+    
+The writers have the freedom to create custom titles for each specific scene.
+  
+## Speaker
+
+  - Format: `CHARACTER-NAME:`
+  
+  - Example: 
+```
+CARU: The sun is already high in the sky, the birds are mocking you.
+```
+
+## Gender Flexion in PT-BR
+
+When writing in PT-BR, it is necessary to use opening and closing tags in ALL words that flex gender.
+  
+Example: 
+```
+???: Time to get up, <sleepyhead>!
+```
+
+Generally, the standard is to write flexed adjectives and pronouns in the masculine.
+  
+The exception to this rule is for definite articles (`"o"`, `"a"`, `"ê"`), which use `<x>`.
+  
+The reason for this is that we need to differentiate the characters of articles (`"o"`/`"a"`/`"ê"`) from those used at the end of adjectives (`"o"`/"a"`/`"e"`).
+  
+Example: 
+```
+PLAYER: Pelo menos não sou <x> <único>.
+```
+  
+During the game execution, all these strings will be dynamically converted to the appropriate flexion according to the pronouns chosen by the player.
+  
+The following characters, when enclosed in `<>`, will be converted into:
+    - ELU
+    - ELA
+    - ELE
+    - x
+    - ê
+    - a
+    - o
+    - ele
+    - elu
+    - ela
+    - ele
+    - dele
+    - delu
+    - dela
+    - dele
+    - seu
+    - sue
+    - sua
+    - seu
+    - meu
+    - minhe
+    - minha
+    - meu
+    - esse
+    - êssu
+    - essa
+    - esse
+    - co* 
+    - que*
+    - ca*
+    - co*
+    - go*
+    - gue*
+    - ga*
+    - go*
+    - o*
+    - e*
+    - a*
+    - o*
+  
+(* These apply only at the end of words.)
+  
+## Dialogue Options
+
+Format: `->`
+  
+Example:
+```
+Is there something blooming between you?
+-> I think there's a passion sprouting...
+    Your mind returns to reality\nwhen you reach your destination.
+-> Nah. We're just classmates.
+    Your mind returns to reality\nwhen you reach your destination.
+-> I don't want anything with him/her.
+    Your mind returns to reality\nwhen you reach your destination.
+```
+
+**Note**: Whenever you create an option, you'll be creating a branch within the scene, and it can take different paths. That's why indentation (tab) is important.
+
+## Node Change within Yarn
+
+Format: `<<jump(nodeTitle)>>`
+  
+Example:
+```
+title: Start
+---
+-> So, are you going to stay planted there?
+    ???: Ah... uh... planted haha, got it...
+    <<jump Professor>>
+===
+    
+title: Professor
+---
+???: What's all this talk outside the classroom?
+<<character("fern")>>
+```
