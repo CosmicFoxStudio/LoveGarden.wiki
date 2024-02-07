@@ -73,6 +73,6 @@ For Scribble's official documentation, click [here](https://www.jujuadams.com/Sc
 | `[jitter]` `[/jitter]`    | Set/unset text to scale erratically. Modified by `scribble_anim_jitter()`                                                          |
 | `[blink]` `[/blink]`      | Set/unset text to flash on and off. Modified by `scribble_anim_blink()`                                                              |
 | `[rainbow]` `[/rainbow]`  | Set/unset rainbow colour cycling. Modified by `scribble_anim_rainbow()`                                                              |
-| `[cycle,hue1,hue2,hue3,hue4]` | Set a custom HSV colour cycle using the specified hues. Up to four hues may be specified. Saturation and value are controlled using `scribble_anim_cycle()` |
+| `[cycle,<hue1>,<hue2>,<hue3>,<hue4>]` | Set a custom HSV colour cycle using the specified hues. Up to four hues may be specified. Saturation and value are controlled using `scribble_anim_cycle()` |
 | `[/cycle]`              | Unset colour cycling                                                                                                               |
                                                                                                        
