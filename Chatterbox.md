@@ -2,7 +2,10 @@ For Chatterbox's official documentation, click [here](https://www.jujuadams.com/
 
 ## Custom Functions 
 
-To add a custom function to be used within Chatterbox and YarnScript, you'll have to call this Chatterbox function `ChatterboxAddFunction("customNameOfFunctionToBeUsedInYarnScript", [TheFunctionCreatedInTheIDE)` inside `obj_game`'s create event.
+To add a custom function to be used within Chatterbox and YarnScript, you'll have to call this Chatterbox function inside `obj_game`'s create event:
+```gml
+ChatterboxAddFunction("customName", [TheFunctionCreatedInTheIDE]);
+``` 
 
 We have already have a number of custom functions that can be called in the Yarn files.
 
