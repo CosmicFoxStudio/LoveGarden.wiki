@@ -9,6 +9,7 @@
 | Fullscreen          | `ESC`      |
 | Pause Game          | `P`        |
 | Debug Transition    | `T`        |
+| Room Selector       | `R`        |
 | Restart Room        | `HOME`     |
 | Next Room           | `PAGEUP`   |
 | Previous Room       | `PAGEDOWN` |
@@ -21,5 +22,7 @@
 | Global Game Variables     | `1`   |
 | Language Variables        | `2`   |
 | Character Variables       | `3`   |
+| Cutscene Variables        | `4`   |
+| Dialogue Variables        | `5`   |
 
 > **Note:** Check the `DEBUG_DRAWER` object to see how the debug system is designed.
