@@ -23,25 +23,25 @@ E.g: `chatterbox_functions`, `input_functions`, etc.
 
 ### Variables
 
-All variables should be written in `camelCase`.
-Function arguments must be written with a `_` prefix.
+- All variables should be written in `camelCase`.
 
 ### Constants (macros)
 
-All macros must be written in `UPPER_CASE_WITH_UNDERSCORES`.
+- All macros must be written in `UPPER_CASE_WITH_UNDERSCORES`.
 
 ### Functions
 
-Custom functions should be written in `PascalCase`, to differentiate from GM's native functions.
+- Custom functions should be written in `PascalCase`, to differentiate from GM's native functions.
+- Function arguments must be written with a `_` prefix.
 
 ### Enumerators
 
-Enums must be written with a `e_` prefix.
+- Enums must be written with a `e_` prefix.
 
 ### Arrays
 
-Arrays must be written in `camelCase` and preferably contain the word `"list"` in their names.
-  Example: `global.dialogueList`
+- Arrays must be written in `camelCase` and preferably contain the word `"list"` in their names.
+- Example: `global.dialogueList`
 
 ---
 
