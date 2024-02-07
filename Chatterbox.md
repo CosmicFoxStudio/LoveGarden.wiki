@@ -94,3 +94,22 @@ Here's a list with all of them:
   - Room change (differs from just changing the background).
   - Format: `<<nextRoom("rm_dormroom")>>`
   - Return type: undefined
+
+
+## Flags
+- **FlagSet**
+  - Change the value of a flag.
+  - Return type: undefined
+  - Format: `<<setFlag("met_solanum", true)>>`
+  - Examples:
+    - Set the flag `"gazebo_visited"` as false
+      - `<<setFlag("gazebo_visited", false)>>`
+    - Increment the flag `"met_solanum"` by 3
+      - `<<setFlag("met_solanum", 3)>>`
+    - Decrement the flag `"met_solanum"` by 1
+      - `<<setFlag("met_solanum", -1)>>`
+
+- **FlagGet**
+  - Check the flag for use in if/else statements.
+  - Return type: Real or boolean
+  - Format: `<<getFlag("met_solanum")>>`
