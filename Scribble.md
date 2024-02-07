@@ -15,8 +15,8 @@ For Scribble's official documentation, click [here](https://www.jujuadams.com/Sc
 
 | Tag       | Behaviour                                                                                                                         |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| `[<name of colour>]`    | Set colour. Colour names are defined in __scribble_config_colours()                                                                |
-| `[#<hex code>]`        | Set colour via a hexcode. Format controlled by macro SCRIBBLE_BGR_COLOR_HEX_CODES                                                 |
+| `[<name of colour>]`    | Set colour. Colour names are defined in `__scribble_config_colours()`                                                                |
+| `[#<hex code>]`        | Set colour via a hexcode. Format controlled by macro `SCRIBBLE_BGR_COLOR_HEX_CODES`                                                 |
 | `[d#<decimal>]`         | Set colour via a decimal integer, using GameMaker’s BGR format                                                                    |
 | `[/colour]` `[/color]` `[/c]` | Reset colour                                                                                                                     |
 | `[alpha,<value>]`       | Sets the alpha blending value for the following text. A value from 0 to 1 should be used, with 0 being invisible and 1 being fully visible |
@@ -36,12 +36,12 @@ For Scribble's official documentation, click [here](https://www.jujuadams.com/Sc
 
 | Tag       | Behaviour                                                                                                                         |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| `[fa_left]`             | Horizontally align this line of text to the left of the .draw() coordinate                                                         |
-| `[fa_center]` `[fa_centre]` | Horizontally align this line of text centrally at the .draw() coordinate                                                            |
-| `[fa_right]`            | Horizontally align this line of text to the right of the .draw() coordinate                                                        |
-| `[fa_top]`              | Vertically align all text to the top of the .draw() coordinate                                                                    |
-| `[fa_middle]`           | Vertically align all text to the middle of the .draw() coordinate                                                                 |
-| `[fa_bottom]`           | Vertically align all text to the bottom of the .draw() coordinate                                                                 |
+| `[fa_left]`             | Horizontally align this line of text to the left of the `.draw()` coordinate                                                         |
+| `[fa_center]` `[fa_centre]` | Horizontally align this line of text centrally at the `.draw()` coordinate                                                            |
+| `[fa_right]`            | Horizontally align this line of text to the right of the `.draw()` coordinate                                                        |
+| `[fa_top]`              | Vertically align all text to the top of the `.draw()` coordinate                                                                    |
+| `[fa_middle]`           | Vertically align all text to the middle of the `.draw()` coordinate                                                                 |
+| `[fa_bottom]`           | Vertically align all text to the bottom of the `.draw()` coordinate                                                                 |
 | `[pin_left]`            | Horizontally align this line of text to the left of the entire textbox                                                             |
 | `[pin_center]` `[pin_centre]` | Horizontally align this line of text centrally versus the entire textbox                                                           |
 | `[pin_right]`           | Horizontally align this line of text to the right of the entire textbox                                                            |
