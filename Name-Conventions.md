@@ -43,16 +43,15 @@ E.g: `chatterbox_functions`, `input_functions`, etc.
 - Arrays must be written in `camelCase` and preferably contain the word `"list"` in their names.
 - Example: `global.dialogueList`
 
----
-
 ## Name Conventions for YARN Files
 
 ### Structure
 
 Every YARN file should follow this same name structure:
+
 `[Prefix][SceneID][Descriptor]_[*Modifier].yarn`
 
-Notice the use of `snake_case` for the file naming.
+> Notice the use of `snake_case` for the file naming.
 
 ### Prefix
 
