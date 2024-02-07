@@ -57,47 +57,20 @@ PLAYER: Pelo menos não sou <x> <único>.
 During the game execution, all these strings will be dynamically converted to the appropriate flexion according to the pronouns chosen by the player.
   
 The following characters, when enclosed in `<>`, will be converted into:
-    - ELU
-    - ELA
-    - ELE
-    - x
-    - ê
-    - a
-    - o
-    - ele
-    - elu
-    - ela
-    - ele
-    - dele
-    - delu
-    - dela
-    - dele
-    - seu
-    - sue
-    - sua
-    - seu
-    - meu
-    - minhe
-    - minha
-    - meu
-    - esse
-    - êssu
-    - essa
-    - esse
-    - co* 
-    - que*
-    - ca*
-    - co*
-    - go*
-    - gue*
-    - ga*
-    - go*
-    - o*
-    - e*
-    - a*
-    - o*
-  
-(* These apply only at the end of words.)
+
+|         |   ELU   |   ELA   |    ELE  |
+|---------|---------|---------|---------|
+|    x    |    ê    |    a    |    o    |
+|   ele   |   elu   |   ela   |   ele   |
+|  dele   |  delu   |  dela   |  dele   |
+|   seu   |   sue   |   sua   |   seu   |
+|   meu   |  minhe  |  minha  |   meu   |
+|  esse   |  êssu   |  essa   |  esse   |
+|   co*   |   que*  |   ca*   |   co*   |
+|   go*   |   gue*  |   ga*   |   go*   |
+|   o*    |    e*   |    a*   |   o*    |
+
+`(* These apply only at the end of words.)`
   
 ## Dialogue Options
 
@@ -110,7 +83,7 @@ Is there something blooming between you?
     Your mind returns to reality\nwhen you reach your destination.
 -> Nah. We're just classmates.
     Your mind returns to reality\nwhen you reach your destination.
--> I don't want anything with him/her.
+-> I don't want anything with them.
     Your mind returns to reality\nwhen you reach your destination.
 ```
 
