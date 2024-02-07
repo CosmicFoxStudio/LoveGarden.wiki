@@ -1,5 +1,17 @@
 For Scribble's official documentation, click [here](https://www.jujuadams.com/Scribble).
 
+## Config Edits
+
+| Macro                                  | Value | Original Value |
+|----------------------------------------|-------|----------------|
+| `SCRIBBLE_ALLOW_TEXT_GETTER`           | true  | false          |
+| `SCRIBBLE_ALLOW_GLYPH_DATA_GETTER`     | true  | false          |
+
+**Note:** Remember to update these macros everytime you download a newer version of the lib.
+
+### Scribble Colors
+- `c_text_green` : `scribble_rgb_to_bgr(TEXT_GREEN)`
+
 ## Formatting Tags
 
 | Tag       | Behaviour                                                                                                                         |
