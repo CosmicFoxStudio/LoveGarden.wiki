@@ -129,7 +129,7 @@ Example:
 <<endif>>
 ```
 
-## METADATA
+## Metadata
 There are 3 in total.
 
 Format: `#[value] #[value] #[value]`
