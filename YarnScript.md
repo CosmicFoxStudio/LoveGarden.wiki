@@ -107,3 +107,32 @@ title: Professor
 ???: What's all this talk outside the classroom?
 <<character("fern")>>
 ```
+
+## IF x ELSEIF x ELSE x ENDIF
+
+Format: `<<if (expression)>>`
+
+Example:
+```
+<<if flag("favePlace")>>
+    <<nextRoom("rm_ecopark")>>
+<<else>>
+    <<nextRoom("rm_campus_map")>>
+<<endif>>
+```
+    
+```
+<<if ((wilting() > 8) && (growth() >= 3))>>
+    <<nextRoom("rm_thoughts")>>
+<<else>>
+    <<nextRoom("rm_dormroom")>>
+<<endif>>
+```
+
+## METADATA
+There are 3 in total.
+
+Format: `#[value] #[value] #[value]`
+  - [0] `(Buff/Debuff) Wilting Points (positive or negative number)`
+  - [1] `(Buff/Debuff) Growth Points (positive or negative number)`
+  - [2] `Make a flag true (flag name, you can create new flags)`
