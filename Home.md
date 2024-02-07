@@ -6,4 +6,4 @@ That said...
 ## Welcome to the LoveGarden wiki!
 
 Browse through the pages in this wiki to learn how each system was built, and how to implement them.
-These pages are divided into sections, whuch you can visualize to the right.
+These pages are divided into sections, which you can visualize to the right.
