@@ -1,5 +1,12 @@
 For Chatterbox's official documentation, click [here](https://www.jujuadams.com/Chatterbox).
 
+## Config Edits
+
+| Macro                                          | Value | Original Value |
+|------------------------------------------------|-------|----------------|
+| `CHATTERBOX_FUNCTION_ARRAY_ARGUMENTS`          | false | true           |
+| `CHATTERBOX_LOCALIZATION_ACKNOWLEDGE_WARNING`  | true  | false          |
+
 ## Custom Functions 
 
 To add a custom function to be used within Chatterbox and YarnScript, you'll have to call this Chatterbox function inside `obj_game`'s create event:
