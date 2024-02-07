@@ -1,3 +1,5 @@
+For Chatterbox's official documentation, click [here](https://www.jujuadams.com/Chatterbox).
+
 ## Custom Functions 
 
 We have a number of custom functions that can be called within the Yarn files.
