@@ -15,7 +15,7 @@ All rooms (except `rm_init`) should have this order of layers, even if you don't
 | Controllers      | Instances layer   | For controllers (persistent objects).                         |
 | Special          | Instances layer   | For specific temporary objects, such as `obj_announcement`.   |
 | UI_Above         | Assets layer      | Highest depth for assets.                                     |
-| Stat             | Instances layer   |                                                               |
+| Stats            | Instances layer   |                                                               |
 | Instances_Above  | Instances layer   | Highest depth for instances.                                  |
 | UI_Mid           | Assets layer      |                                                               |
 | Instances_Mid    | Instances layer   |                                                               |
