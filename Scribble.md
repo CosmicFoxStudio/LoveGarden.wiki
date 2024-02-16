@@ -2,6 +2,8 @@ For Scribble's official documentation, click [here](https://www.jujuadams.com/Sc
 
 ## Config Edits
 
+Replace these inside the `__scribble_config_behaviours` script. 
+
 | Macro                                  | Value In Game | Original Value |
 |----------------------------------------|---------------|----------------|
 | `SCRIBBLE_ALLOW_TEXT_GETTER`           | true          | false          |
