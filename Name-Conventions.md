@@ -48,9 +48,14 @@ This includes: objects, rooms, sprites, sequences, sounds, etc.
 
 Every YARN file should follow this same name structure:
 
-`[Prefix][SceneID][Descriptor]_[*Modifier].yarn`
+`[Prefix]_[SceneID]_[Descriptor]_[*Modifier].yarn`
 
 > Notice the use of `snake_case` for the file naming.
+
+Examples:
+`main_scene1_initial.yarn
+chara_scene2_unicorridor.yarn
+main_scene5-2_dormroom_afternoon.yarn`
 
 ### Prefix
 
