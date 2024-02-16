@@ -87,14 +87,14 @@ Here's comprehensive list with all of them:
 
 - **ChangeRelationshipBar**
   - Adds or removes hearts to romanceable characters relationship bars.
-  - Format: `<<changeRelationshipBar("name", [value])>>`
+  - Format: `<<changeRelationship("name", [value])>>`
   - Parameters: (string) name of character, (int) number of hearts to add or remove
   - Return type: no return type
   - Note: The value is optional; if not specified, the default is to add 1 heart. Negative values can also be added.
 
 - **GetRelationshipBar**
   - Checks relationship bars of romanceable characters.
-  - Format: `<<getRelationshipBar("name")>>`
+  - Format: `<<getRelationship("name")>>`
   - Parameters: (string) name of character
   - Return type: (int) value of a certain character's relationship bar
 
