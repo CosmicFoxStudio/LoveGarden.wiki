@@ -4,7 +4,7 @@ For Chatterbox's official documentation, click [here](https://www.jujuadams.com/
 
 Replace these inside the `__ChatterboxConfig` script. 
 
-| Macro                                          | Value In Game | Original Value |
+| Macro                                          | Our value     | Default Value  |
 |------------------------------------------------|---------------|----------------|
 | `CHATTERBOX_FUNCTION_ARRAY_ARGUMENTS`          | false         | true           |
 | `CHATTERBOX_LOCALIZATION_ACKNOWLEDGE_WARNING`  | true          | false          |
