@@ -136,7 +136,7 @@ title: Professor
 
 Format: `<<if (expression)>>`
 
-Example:
+Examples:
 ```
 <<if flag("favePlace")>>
     <<nextRoom("rm_ecopark")>>
