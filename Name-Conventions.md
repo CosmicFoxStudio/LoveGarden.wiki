@@ -18,7 +18,7 @@ This includes: objects, rooms, sprites, sequences, sounds, etc.
 | Shaders    | `shd_`   | `shd_effect`  |
 | Fonts      | `fnt_`   | `fnt_dialog`  |
 
-**Exception:**: Global scripts that store many associated functions.
+**Exception:** Global scripts that store many associated functions.
 E.g: `chatterbox_functions`, `input_functions`, etc.
 
 ### Variables
