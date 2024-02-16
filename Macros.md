@@ -6,33 +6,33 @@ These macros define various constants and settings used throughout the game.
 
 ### Debugging
 
-| Name         | Value | Description                                                                       |
-|--------------|-------|-----------------------------------------------------------------------------------|
-| `DEBUGGING`  | true  | Enables or disables debug mode. For building the game, it must be set to `false`. |
+| Name         | Our Value | Description                                                                       |
+|--------------|-----------|-----------------------------------------------------------------------------------|
+| `DEBUGGING`  | true      | Enables or disables debug mode. For building the game, it must be set to `false`. |
 
 ### Dimensions and Coordinates
 
-| Name            | Value | Description                                         |
-|-----------------|-------|-----------------------------------------------------|
-| `SCREEN_WIDTH`  | 640   | Width of the game screen in pixels.                 |
-| `SCREEN_HEIGHT` | 360   | Height of the game screen in pixels.                |
-| `TEXT_WIDTH`    | 400   | Width in pixels of the text area inside a textbox.  |               
-| `ORIGIN_X`      | 0     | X-coordinate of the origin point.                   |
-| `ORIGIN_Y`      | 0     | Y-coordinate of the origin point.                   |
+| Name            | Our Value | Description                                         |
+|-----------------|-----------|-----------------------------------------------------|
+| `SCREEN_WIDTH`  | 640       | Width of the game screen in pixels.                 |
+| `SCREEN_HEIGHT` | 360       | Height of the game screen in pixels.                |
+| `TEXT_WIDTH`    | 400       | Width in pixels of the text area inside a textbox.  |               
+| `ORIGIN_X`      | 0         | X-coordinate of the origin point.                   |
+| `ORIGIN_Y`      | 0         | Y-coordinate of the origin point.                   |
  
 > **Note**: You are not required to use the origin constants, but it helps a lot to do Find & Replace within the IDE.
 
 ### Frame Rate
 
-| Name              | Value | Description                                                               |
-|-------------------|-------|---------------------------------------------------------------------------|
-| `DT`              | 60    | Delta Time, equivalent to 60 frames per second (FPS) or the `room_speed`. |
+| Name              | Our Value | Description                                                               |
+|-------------------|-----------|---------------------------------------------------------------------------|
+| `DT`              | 60        | Delta Time, equivalent to 60 frames per second (FPS) or the `room_speed`. |
 
 ### Sequence Animation Frame
 
-| Name               | Value | Description                                                        |
-|--------------------|-------|--------------------------------------------------------------------|
-| `SEQ_MIDDLE_FRAME` | 30    | Frame number representing the middle of a sequence.                |
+| Name               | Our Value | Description                                                        |
+|--------------------|-----------|--------------------------------------------------------------------|
+| `SEQ_MIDDLE_FRAME` | 30        | Frame number representing the middle of a sequence.                |
 
 ### Colors
 
