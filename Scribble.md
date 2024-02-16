@@ -4,7 +4,7 @@ For Scribble's official documentation, click [here](https://www.jujuadams.com/Sc
 
 Replace these inside the `__scribble_config_behaviours` script. 
 
-| Macro                                  | Our value     | Original Value |
+| Macro                                  | Our value     | Default Value  |
 |----------------------------------------|---------------|----------------|
 | `SCRIBBLE_ALLOW_TEXT_GETTER`           | true          | false          |
 | `SCRIBBLE_ALLOW_GLYPH_DATA_GETTER`     | true          | false          |
