@@ -128,11 +128,3 @@ Example:
     <<nextRoom("rm_dormroom")>>
 <<endif>>
 ```
-
-## Metadata
-There are 3 in total.
-
-Format: `#[value] #[value] #[value]`
-  - [0] `(Buff/Debuff) Wilting Points (positive or negative number)`
-  - [1] `(Buff/Debuff) Growth Points (positive or negative number)`
-  - [2] `Make a flag true (flag name, you can create new flags)`
