@@ -94,7 +94,7 @@ The following characters, when enclosed in `<>`, will be converted into:
 |   go*   |   gue*  |   ga*   |   go*   |
 |   o*    |    e*   |    a*   |   o*    |
 
-`(* These apply only at the end of words.)`
+> (* These apply only at the end of words.)
   
 ## Dialogue Options
 
