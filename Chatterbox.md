@@ -1,11 +1,14 @@
+
 For Chatterbox's official documentation, click [here](https://www.jujuadams.com/Chatterbox).
 
 ## Config Edits
 
-| Macro                                          | Value | Original Value |
-|------------------------------------------------|-------|----------------|
-| `CHATTERBOX_FUNCTION_ARRAY_ARGUMENTS`          | false | true           |
-| `CHATTERBOX_LOCALIZATION_ACKNOWLEDGE_WARNING`  | true  | false          |
+This needs to be replaced everytime Chatterbox is updated. 
+
+| Macro                                          | Value In Game | Original Value |
+|------------------------------------------------|---------------|----------------|
+| `CHATTERBOX_FUNCTION_ARRAY_ARGUMENTS`          | false         | true           |
+| `CHATTERBOX_LOCALIZATION_ACKNOWLEDGE_WARNING`  | true          | false          |
 
 ## Custom Functions 
 
