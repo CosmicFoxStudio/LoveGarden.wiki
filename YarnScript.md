@@ -22,8 +22,31 @@ There are a couple special titles, used only for redirecting with the `<<jump>>`
 - Noon
 - Afternoon
 - Night
-    
-The writers have the freedom to create custom titles for each specific scene.
+
+Here's how you would use them:
+
+```
+title: Morning
+---
+<<jump WakeUp>>
+===
+
+title: Noon
+---
+===
+
+title: Afternoon 
+---
+<<jump Chitchat>>
+===
+
+title: Night
+---
+<<jump GoodNight>>
+===
+```
+The nodes `Morning`, `Noon`, `Afternoon` and `Night` are **redirection nodes**. Their sole function is to call the `<<jump>>` command to redirect to the right node depending on current daytime.
+The nodes `WakeUp`, `Chitchat` and GoodNight` are custom nodes, the writers have the freedom to create custom titles for each specific scene.
   
 ## Speaker
 
@@ -33,6 +56,7 @@ The writers have the freedom to create custom titles for each specific scene.
 ```
 CARU: The sun is already high in the sky, the birds are mocking you.
 ```
+> **Obs:** For consistency when displaying the text inside the nametag, the character names should be all in uppercase.
 
 ## Gender Flexion in PT-BR
 
@@ -40,20 +64,20 @@ When writing in PT-BR, it is necessary to use opening and closing tags in ALL wo
   
 Example: 
 ```
-???: Time to get up, <sleepyhead>!
+???: Hora de levantar, <dorminhoco>!
 ```
 
 Generally, the standard is to write flexed adjectives and pronouns in the masculine.
   
 The exception to this rule is for definite articles (`"o"`, `"a"`, `"ê"`), which use `<x>`.
   
-The reason for this is that we need to differentiate the characters of articles (`"o"`/`"a"`/`"ê"`) from those used at the end of adjectives (`"o"`/"a"`/`"e"`).
+The reason for this is that we need to differentiate the characters of articles (`"o"`/`"a"`/`"ê"`) from those used at the end of adjectives (`"o"`/`"a"`/`"e"`).
   
 Example: 
 ```
 PLAYER: Pelo menos não sou <x> <único>.
 ```
-  
+
 During the game execution, all these strings will be dynamically converted to the appropriate flexion according to the pronouns chosen by the player.
   
 The following characters, when enclosed in `<>`, will be converted into:
@@ -89,7 +113,7 @@ Is there something blooming between you?
 
 **Note**: Whenever you create an option, you'll be creating a branch within the scene, and it can take different paths. That's why indentation (tab) is important.
 
-## Node Change within Yarn
+## Node Change within Yarn (JUMP)
 
 Format: `<<jump(nodeTitle)>>`
   
