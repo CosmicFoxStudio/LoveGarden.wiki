@@ -39,7 +39,7 @@ This includes: objects, rooms, sprites, sequences, sounds, etc.
 
 ### Arrays
 
-- Arrays must be written in `camelCase` and preferably contain the word `"list"` in their names.
+- Arrays must be written in `camelCase` and preferably contain the word `List` in their names.
 - Example: `global.dialogueList`
 
 ## Name Conventions for YARN Files
