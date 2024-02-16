@@ -8,13 +8,14 @@
 **IMPORTANT:**
 For convenience, when making a new room, duplicate `rm_template`.
 
-All rooms should have this order of layers, even if you don't use them all.
+All rooms (except `rm_init`) should have this order of layers, even if you don't use them all.
 
 | Layer Name       | Layer Type        | Description                                                   |
 |------------------|-------------------|---------------------------------------------------------------|
 | Controllers      | Instances layer   | For controllers (persistent objects).                         |
 | Special          | Instances layer   | For specific temporary objects, such as `obj_announcement`.   |
 | UI_Above         | Assets layer      | Highest depth for assets.                                     |
+| Stat             | Instances layer   |                                                               |
 | Instances_Above  | Instances layer   | Highest depth for instances.                                  |
 | UI_Mid           | Assets layer      |                                                               |
 | Instances_Mid    | Instances layer   |                                                               |
