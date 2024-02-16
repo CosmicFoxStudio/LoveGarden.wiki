@@ -1,8 +1,8 @@
 # Shortcuts
 
-**IMPORTANT!** Debug Mode can only be activated if the `DEBUGGING` macro is set to `true`.
+**IMPORTANT:** Debug Mode can only be activated if the `DEBUGGING` macro is set to `true`.
 
-| Action              | Key        |
+| Action                    | Key        |
 |---------------------------|------------|
 | Activate Debug Mode       | `0`        |
 | Display FPS               | `F`        |
