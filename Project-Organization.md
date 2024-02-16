@@ -5,7 +5,7 @@
 
 ## Rooms & Layers Order
 
-**IMPORTANT!**
+**IMPORTANT:**
 For convenience, when making a new room, duplicate `rm_template`.
 
 All rooms should have this order of layers, even if you don't use them all.
