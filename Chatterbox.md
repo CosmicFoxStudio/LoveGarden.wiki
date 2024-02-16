@@ -122,7 +122,7 @@ Here's comprehensive list with all of them:
 - **FlagSet**
   - Change the value of a flag.
   - Format: `<<setFlag("met_solanum", true)>>`
-  - Parameters: (string) flag name, (bool) state to set the flag
+  - Parameters: (string) flag name, (bool) state to set the flag OR (int) value to add on flag
   - Return type: no return type
 
 - **FlagGet**
