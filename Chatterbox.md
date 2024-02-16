@@ -129,4 +129,4 @@ Here's comprehensive list with all of them:
   - Check the flag for use in if/else statements.
   - Format: `<<getFlag("met_solanum")>>`
   - Parameters: (string) flag name
-  - Return type: (bool) flag state
+  - Return type: (bool) flag state OR (int) flag value OR undefined if not found
