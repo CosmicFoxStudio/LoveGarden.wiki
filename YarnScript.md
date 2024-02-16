@@ -17,7 +17,7 @@ title:
 ```
 The file can contain multiple nodes.
   
-There are a couple special titles, used only for redirecting with the `<<jump>>` command. They are:
+There are a couple of special titles, used only for redirecting with the `<<jump>>` command. They are:
 - Morning
 - Noon
 - Afternoon
@@ -46,7 +46,7 @@ title: Night
 ===
 ```
 The nodes `Morning`, `Noon`, `Afternoon` and `Night` are **redirection nodes**. Their sole function is to call the `<<jump>>` command to redirect to the right node depending on current daytime.
-The nodes `WakeUp`, `Chitchat` and GoodNight` are custom nodes, the writers have the freedom to create custom titles for each specific scene.
+The nodes `WakeUp`, `Chitchat` and `GoodNight` are custom nodes, the writers have the freedom to create custom titles for each specific scene.
   
 ## Speaker
 
