@@ -20,7 +20,7 @@ These macros define various constants and settings used throughout the game.
 | `ORIGIN_X`     | 0     | X-coordinate of the origin point.                   
 | `ORIGIN_Y`     | 0     | Y-coordinate of the origin point.                   
 
-> *Note*: You are not required to use the origin constants, but it helps a lot to do `Find & Replace` within the IDE.
+> **Note**: You are not required to use the origin constants, but it helps a lot to do Find & Replace within the IDE.
 
 ### Frame Rate
 
