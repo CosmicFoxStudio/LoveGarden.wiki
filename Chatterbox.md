@@ -84,6 +84,7 @@ Here's comprehensive list with all of them:
   - Format: `<<save()>>`
   - Parameters: no parameters
   - Return type: no return type
+  - Note: This function is in the `save_load_functions` script
 
 - **ChangeRelationshipBar**
   - Adds or removes hearts to romanceable characters relationship bars.
