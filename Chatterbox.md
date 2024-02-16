@@ -13,6 +13,7 @@ This needs to be replaced everytime Chatterbox is updated.
 ## Custom Functions 
 
 To add a custom function to be used within Chatterbox and YarnScript, you'll have to call this Chatterbox function inside `obj_game`'s create event:
+
 ```gml
 ChatterboxAddFunction("customName", [TheFunctionCreatedInTheIDE]);
 ``` 
