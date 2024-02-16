@@ -1,6 +1,8 @@
 # Shortcuts
 
-**IMPORTANT:** Debug Mode can only be activated if the `DEBUGGING` macro is set to `true`.
+**IMPORTANT:** Debug Mode can only be activated if the `DEBUGGING` macro is set to `true`. 
+
+> Check all game macros [here](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Macros).
 
 | Action                    | Key        |
 |---------------------------|------------|
