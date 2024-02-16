@@ -132,7 +132,7 @@ title: Professor
 <<character("fern")>>
 ```
 
-## IF x ELSEIF x ELSE x ENDIF
+## IF x ELSE x ENDIF
 
 Format: `<<if (expression)>>`
 
