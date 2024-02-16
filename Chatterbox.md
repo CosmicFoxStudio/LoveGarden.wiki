@@ -3,12 +3,14 @@ For Chatterbox's official documentation, click [here](https://www.jujuadams.com/
 
 ## Config Edits
 
-This needs to be replaced everytime Chatterbox is updated. 
+Replace these inside the `__ChatterboxConfig` script. 
 
 | Macro                                          | Value In Game | Original Value |
 |------------------------------------------------|---------------|----------------|
 | `CHATTERBOX_FUNCTION_ARRAY_ARGUMENTS`          | false         | true           |
 | `CHATTERBOX_LOCALIZATION_ACKNOWLEDGE_WARNING`  | true          | false          |
+
+**Note:** Remember to update these macros everytime you download a newer version of the lib.
 
 ## Custom Functions 
 
