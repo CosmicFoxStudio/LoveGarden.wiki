@@ -1,7 +1,7 @@
 ## Global Scope
 
 - Global variables should all be declared inside `obj_game`.
-- Enumerators should be declared inside the `Enums()` script.
+- Enumerators should be declared inside the `Enums()` function.
 
 ## Rooms & Layers Order
 
