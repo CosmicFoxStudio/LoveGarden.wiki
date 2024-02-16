@@ -46,33 +46,34 @@ This includes: objects, rooms, sprites, sequences, sounds, etc.
 
 ### Structure
 
-Every YARN file should follow this same name structure:
+Every YARN file that is a **mandatory event** should follow this same name structure:
 
-`[Prefix]_[SceneID]_[Descriptor]_[*Modifier].yarn`
+```
+[Prefix]_[Day]_[Location].yarn
+```
 
-> Notice the use of `snake_case` for the file naming.
+Every YARN file that is a **bonus event** should follow this same name structure:
+
+```
+[Prefix]_[Day]_bonus.yarn
+```
+> Notice the use of `snake_case` for the file naming in both cases.
 
 Examples:
-- `main_scene1_initial.yarn`
-- `chara_scene2_unicorridor.yarn`
-- `main_scene5-2_dormroom_afternoon.yarn`
+- `main_day0_test.yarn`
+- `chara_day3_ecopark.yarn`
+- `main_day1_bonus.yarn`
 
 ### Prefix
 
-- Either one of these:
+Either one of these:
 - `main`: Files belonging to the main storyline.
 - `chara`: Files specific to a character's route.
 
-### Scene ID
+### Day
 
-- Identifies the specific scene within the main storyline or character route.
-- `sceneX`: For a specific scene.
-- `sceneX-X`: Used for branching scenes.
+Identifies the specific day in which the scene takes place.
 
-### Descriptors
+### Location
 
-Describe the scene using a keyword of relevance.
-
-### Modifier
-
-Optional modifiers for scenes that may require additional information for clarity.
+Identifies the specific location in which the scene takes place.
