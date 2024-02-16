@@ -53,9 +53,9 @@ Every YARN file should follow this same name structure:
 > Notice the use of `snake_case` for the file naming.
 
 Examples:
-* `main_scene1_initial.yarn`
-* `chara_scene2_unicorridor.yarn`
-* `main_scene5-2_dormroom_afternoon.yarn`
+- `main_scene1_initial.yarn`
+- `chara_scene2_unicorridor.yarn`
+- `main_scene5-2_dormroom_afternoon.yarn`
 
 ### Prefix
 
