@@ -12,7 +12,9 @@ Replace these inside the `__scribble_config_behaviours` script.
 **Note:** Remember to update these macros everytime you download a newer version of the lib.
 
 ### Scribble Colors
-- `c_text_green` : `scribble_rgb_to_bgr(TEXT_GREEN)`
+| Color Name                    | Color Function                    | Role
+|-------------------------------|-----------------------------------|--------------------------------------
+| `c_text_green`                | `scribble_rgb_to_bgr(TEXT_GREEN)` | Dialogue default text color          
 
 ## Formatting Tags
 
