@@ -1,6 +1,6 @@
 ## Main Structure
 
-Every yarn file must end with .yarn.
+Every yarn file must end with `.yarn`.
   
 The content of the file is filled with nodes.
   
