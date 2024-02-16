@@ -78,7 +78,7 @@ Example:
 PLAYER: Pelo menos não sou <x> <único>.
 ```
 
-During the game execution, all these strings will be dynamically converted to the appropriate flexion according to the pronouns chosen by the player.
+During the game's execution, all these strings will be dynamically converted to the appropriate flexion according to the pronouns chosen by the player.
   
 The following characters, when enclosed in `<>`, will be converted into:
 
