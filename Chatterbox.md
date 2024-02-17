@@ -117,6 +117,11 @@ Here's comprehensive list with all of them:
   - Parameters: (string) name of room to change
   - Return type: no return type
 
+- **DialogueTransition**
+  - Makes the transition VFX
+  - Format: `<<transition()>>`
+  - Parameters: no parameters
+  - Return type: no return type
 
 ## Flag Custom Functions
 - **FlagSet**
