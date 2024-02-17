@@ -27,7 +27,7 @@ You can see the implementations of these custom functions in `chatterbox_functio
 
 Here's comprehensive list with all of them:
 
-- **GameAddAction**
+- **AddAction**
   - Adds a certain number of actions
   - Format: `<<addAction(-1)>>`
   - Parameters: (int) number of actions to add (positive or negative)
@@ -39,7 +39,7 @@ Here's comprehensive list with all of them:
   - Parameters: (string) name of character to assign route
   - Return type: no return type
 
-- **GameBackToTitle**
+- **BackToTitle**
   - Goes back to the title (returns to Title Screen and changes the Game State)
   - Format: `<<backTitle()>>`
   - Parameters: no parameters
