@@ -132,7 +132,7 @@ title: Professor
 <<character("fern")>>
 ```
 
-## IF x ELSE x ENDIF
+## IF x ELSEIF x ELSE x ENDIF
 
 Format: `<<if (expression)>>`
 
@@ -148,7 +148,9 @@ Examples:
 ```
 <<if ((wilting() > 8) && (growth() >= 3))>>
     <<nextRoom("rm_thoughts")>>
-<<else>>
+<<elseif (growth() < 3)>>
     <<nextRoom("rm_dormroom")>>
+<<else>>
+    <<nextRoom("rm_school")>>
 <<endif>>
 ```
