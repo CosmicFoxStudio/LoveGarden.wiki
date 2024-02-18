@@ -40,6 +40,10 @@ All objects in this subfolder are children of `obj_place_parent`. They are all b
 
 ## Persistent Objects
 
+These are objects that are instantiated only once and stay present even when there is a room change. They carry information and functions that are used in other objects and code.
+
+- `DEBUG_DRAWER`: Has all the logic of [Debug Mode](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Debug-Mode).
+
 ## Rooms
 
 ## Save&Load
