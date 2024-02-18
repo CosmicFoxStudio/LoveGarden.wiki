@@ -3,11 +3,33 @@
 - Global variables should all be declared inside `obj_game`.
 - Enumerators should be declared inside the `Enums()` function.
 
-## Rooms & Layers Order
-
+## Rooms
 **IMPORTANT:**
-For convenience, when making a new room, duplicate `rm_template`.
+For convenience, when making a new scenes room, duplicate `rm_template`.
 
+### All game rooms
+
+#### Scene rooms
+| Name                | Type              | Description                                     
+|---------------------|-------------------|-------------------------------------------------
+| `rm_dream`          | Cutscene          | Used for the dream cutscene.                        
+| `rm_dormitory`      | Scene             | Used for scenes that take place in the **Dormitory**.  
+| `rm_boat`           | Scene             | Used for scenes that take place in the **Boat**. 
+| `rm_sciences`       | Scene             | Used for scenes that take place in the **Sciences Dept**.  
+| `rm_central`        | Scene             | Used for scenes that take place in the **Central Building**.  
+| `rm_gazebo`         | Scene             | Used for scenes that take place in the **Gazebo**.  
+
+#### Other rooms
+| Name              | Type                | Description                                     
+|-------------------|---------------------|-------------------------------------------------
+| `rm_template`       | Template          | Used as a template for the room scenes.                        
+| `rm_init`           | Special           | Special room used to initialize Persistent Objects.  
+| `rm_lang`           | Special           | For selecting the language that will be use throughout the game. 
+| `rm_file_selection` | Special           | Used to select the slot with saved data to be played.  
+| `rm_title`          | Special           | Title Screen room.
+| `rm_test`           | Special           | Room used for testing when debugging the game.
+
+### Room Layer Order
 All rooms (except `rm_init`) should have this order of layers, even if you don't use them all.
 
 | Layer Name       | Layer Type        | Description                                                   |
