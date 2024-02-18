@@ -12,3 +12,7 @@ Here you can find a list of the objects that exist in game and a brief descripti
 
 - `obj_rect`: Rectangle used as "button" to the elements in `obj_player_creator`.
 
+## Dialogue System
+
+- `obj_characters`: Draw a character on screen based on the variables that choose the sprite (`chara`) and the expression (`characterExpression`).
+
