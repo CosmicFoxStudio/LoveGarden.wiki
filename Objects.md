@@ -44,6 +44,8 @@ These are objects that are instantiated only once and stay present even when the
 
 - `DEBUG_DRAWER`: Has all the logic of [Debug Mode](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Debug-Mode).
 
+- `obj_game`: The main object of the game. Carries all global variables and initializations.
+
 ## Rooms
 
 ## Save&Load
