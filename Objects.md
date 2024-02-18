@@ -16,3 +16,4 @@ Here you can find a list of the objects that exist in game and a brief descripti
 
 - `obj_characters`: Draw a character on screen based on the variables that choose the sprite (`chara`) and the expression (`characterExpression`).
 
+- `obj_node_controller`: The brain of the Dialogue System, the place where the magic happens, here the `.yarn` files are read and the text and/or options are shown to the player.
