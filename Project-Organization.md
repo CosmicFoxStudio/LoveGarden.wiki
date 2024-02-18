@@ -31,6 +31,7 @@ These are all the rooms that exist in the game project.
 
 ### Room Layer Order
 All `Scene Rooms` mentioned above should have this order of layers, even if you don't use them all.
+
 The `Special Rooms` can have custom layer order.
 
 | Layer Name       | Layer Type        | Description                                                   |
