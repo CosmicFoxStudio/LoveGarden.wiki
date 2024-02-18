@@ -17,3 +17,23 @@ Here you can find a list of the objects that exist in game and a brief descripti
 - `obj_characters`: Draw a character on screen based on the variables that choose the sprite (`chara`) and the expression (`characterExpression`).
 
 - `obj_node_controller`: The brain of the Dialogue System, the place where the magic happens, here the `.yarn` files are read and the text and/or options are shown to the player.
+
+## Map
+
+- `obj_map_actions`: Shows how many actions the player has. This object is used only on the map.
+
+- `obj_map_controller`: Controller of all the things in the map. Instantiates `obj_ui_btn_calendar`, `obj_ui_btn_config` and `obj_map_actions`.
+
+- `obj_place_parent`: The parent of all objects in the subfolder "Places". It has some basic things that all of the children have in common.
+
+### Places
+
+All objects in this subfolder are children of `obj_place_parent`. They are all buttons used on the map to help the player navigate the rooms. This is a list of them:
+
+- `obj_place_classroom`
+- `obj_place_courtyard`
+- `obj_place_dormitory`
+- `obj_place_dormroom`
+- `obj_place_gazebo`
+- `obj_place_restaurant`
+- `obj_place_school`
