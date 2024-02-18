@@ -6,7 +6,7 @@ Assets, scripts and objects are organized in folders like this:
 | Dialogue System    | Objects and code used in the Dialogue System, the brain of this system is `obj_node_controller`                                  |
 | Fonts              | All the fonts used in the game                                                                                                   |
 | Libraries          | Libraries used in the game: Chatterbox and Scribble                                                                              |
-| Map                | |
+| Map                | Everything that makes the map work                                                                                               |
 | Persistent Objects | |
 | Rooms              | |
 | Save&Load          | |
