@@ -37,3 +37,21 @@ All objects in this subfolder are children of `obj_place_parent`. They are all b
 - `obj_place_gazebo`
 - `obj_place_restaurant`
 - `obj_place_school`
+
+## Persistent Objects
+
+## Rooms
+
+## Save&Load
+
+## Scripts
+
+## Sequences
+
+## Sounds
+
+## Sprites
+
+## UI
+
+## Utils Objects
