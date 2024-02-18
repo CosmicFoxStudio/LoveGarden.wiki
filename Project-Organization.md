@@ -4,14 +4,11 @@
 - Enumerators should be declared inside the `Enums()` function.
 
 ## Rooms
-**IMPORTANT:**
-For convenience, when making a new scenes room, duplicate `rm_template`.
-
-### All game rooms
-
 These are all the rooms that exist in the game project.
 
-#### Scene rooms
+> **IMPORTANT:** For convenience, when making a new scenes room, duplicate `rm_template`.
+
+#### Scene Rooms
 | Name                | Type              | Description                                     
 |---------------------|-------------------|-------------------------------------------------
 | `rm_dream`          | Cutscene          | Used for the dream cutscene.                        
@@ -22,7 +19,7 @@ These are all the rooms that exist in the game project.
 | `rm_gazebo`         | Scene             | Used for scenes that take place in the **Gazebo**.  
 | `rm_lake`           | Scene             | Used for scenes that take place in the **Lake**. 
 
-#### Other rooms
+#### Special Rooms
 | Name              | Type                | Description                                     
 |-------------------|---------------------|-------------------------------------------------
 | `rm_template`       | Template          | Used as a template for the room scenes.                        
@@ -33,7 +30,8 @@ These are all the rooms that exist in the game project.
 | `rm_test`           | Special           | Room used for testing when debugging the game.
 
 ### Room Layer Order
-All rooms (except `rm_init`) should have this order of layers, even if you don't use them all.
+All `Scene Rooms` mentioned above should have this order of layers, even if you don't use them all.
+The `Special Rooms` can have custom layer order.
 
 | Layer Name       | Layer Type        | Description                                                   |
 |------------------|-------------------|---------------------------------------------------------------|
