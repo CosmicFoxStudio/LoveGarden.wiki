@@ -9,6 +9,8 @@ For convenience, when making a new scenes room, duplicate `rm_template`.
 
 ### All game rooms
 
+These are all the rooms that exist in the game project.
+
 #### Scene rooms
 | Name                | Type              | Description                                     
 |---------------------|-------------------|-------------------------------------------------
@@ -18,6 +20,7 @@ For convenience, when making a new scenes room, duplicate `rm_template`.
 | `rm_sciences`       | Scene             | Used for scenes that take place in the **Sciences Dept**.  
 | `rm_central`        | Scene             | Used for scenes that take place in the **Central Building**.  
 | `rm_gazebo`         | Scene             | Used for scenes that take place in the **Gazebo**.  
+| `rm_lake`           | Scene             | Used for scenes that take place in the **Lake**. 
 
 #### Other rooms
 | Name              | Type                | Description                                     
