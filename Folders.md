@@ -1,5 +1,17 @@
 Assets, scripts and objects are organized in folders like this:
 
-| Folder                    | Key        |
+| Folder            | Description        |
 |---------------------------|------------|
-| Activate Debug Mode       | `0`        |
+| Cutscenes       | `0`        |
+| Cutscenes       | `0`        |
+| Cutscenes       | `0`        |
+| Cutscenes       | `0`        |
+| Cutscenes       | `0`        |
+| Cutscenes       | `0`        |
+| Cutscenes       | `0`        |
+| Cutscenes       | `0`        |
+| Cutscenes       | `0`        |
+| Cutscenes       | `0`        |
+| Cutscenes       | `0`        |
+| Cutscenes       | `0`        |
+| Cutscenes       | `0`        |
