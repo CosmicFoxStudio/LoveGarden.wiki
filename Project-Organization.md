@@ -14,7 +14,7 @@ These are all the rooms that exist in the game project.
 | `rm_dream`          | Cutscene          | Used for the dream cutscene.                        
 | `rm_dormitory`      | Scene             | Used for scenes that take place in the **Dormitory**.  
 | `rm_boat`           | Scene             | Used for scenes that take place in the **Boat**. 
-| `rm_sciences`       | Scene             | Used for scenes that take place in the **Sciences Dept**.  
+| `rm_science `       | Scene             | Used for scenes that take place in the **Science Dept**.  
 | `rm_central`        | Scene             | Used for scenes that take place in the **Central Building**.  
 | `rm_gazebo`         | Scene             | Used for scenes that take place in the **Gazebo**.  
 | `rm_lake`           | Scene             | Used for scenes that take place in the **Lake**. 
@@ -37,7 +37,7 @@ Each scene room (except for `rm_dream`) represents a location that has sublocati
 |-----------------|-------------------|----------------|----------------|-----------------
 | `rm_dormitory`  | Dormitory         | Dormroom       | Dorm Hall      | Main Floor
 | `rm_boat`       | Boat              | Departure      | Arrival        | -
-| `rm_sciences`   | Sciences Dept     | Hall           | Classroom 1    | Classroom 2
+| `rm_science`    | Science Dept      | Hall           | Classroom 1    | Classroom 2
 | `rm_central`    | Central Building  | Courtyard      | Restaurant     | -
 | `rm_gazebo`     | Gazebo            | Outside        | Inside         | -
 | `rm_lake`       | Lake              | Lake           | -              | -
