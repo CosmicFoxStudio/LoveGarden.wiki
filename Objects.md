@@ -100,7 +100,7 @@ These are animation objects that can be edited and played in the editor. They ca
 
 ### Lang Menu
 
-- `obj_lang_menu`: 
+- `obj_lang_menu`: Has the logic of choosing a language in `rm_lang`. It instantiates the UI elements that are necessary for this action.
 
 - `obj_lang_menu_btn`: Buttons that appear in `rm_lang`. They can confirm or cancel the language choice.
 
