@@ -29,6 +29,8 @@ These are all the rooms that exist in the game project.
 | `rm_title`          | Special             | Title Screen room.
 | `rm_test`           | Special             | Room used for testing when debugging the game.
 
+## Layers
+
 ### Room Layer Order
 All `Scene Rooms` mentioned above should have this order of layers, even if you don't use them all.
 
