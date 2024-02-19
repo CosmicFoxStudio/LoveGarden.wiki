@@ -70,9 +70,23 @@ These are animation objects that can be edited and played in the editor. They ca
 
 ### Config Menu
 
-- `obj_config_menu`: 
+- `obj_config_menu`: Has all the logic that makes the Config Menu work. It was programmed in a way that it`s easy to add new features to the Config Menu. Pretty crazy!
 
 ### Game UI
+
+- `obj_ui_btn_actions`: 
+
+- `obj_ui_btn_calendar`: 
+
+- `obj_ui_btn_close_menu`: 
+
+- `obj_ui_btn_config`: 
+
+- `obj_ui_btn_events`: 
+
+- `obj_ui_btn_map`: 
+
+- `obj_ui_btn_parent`: 
 
 ### HelpBox
 
