@@ -68,4 +68,12 @@ These are animation objects that can be edited and played in the editor. They ca
 
 ## UI
 
+
+
 ## Utils Objects
+
+- `obj_announcement`:
+
+- `obj_timer`:
+
+- `obj_timer_transition`:
