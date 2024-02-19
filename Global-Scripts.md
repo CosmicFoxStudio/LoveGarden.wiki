@@ -16,8 +16,8 @@ These are scripts in the Scripts folder that have functions that are used by oth
 | `save_load_functions`         | 
 | `scr_enums`                   | All enumerators used in game
 | `scr_progress`                | Function to check the progress of the player
-| `scr_resolution`              | Description
-| `scr_wave`                    | Description
-| `scribble_functions`          | Description
-| `sequence_functions`          | Description
-| `stats_functions`             | Description
+| `scr_resolution`              | Function to set resolution
+| `scr_wave`                    | A wave function!
+| `scribble_functions`          | Functions to use with Scribble
+| `sequence_functions`          | Functions to make sequences in a specific layer
+| `stats_functions`             | Functions to help with values and stats
