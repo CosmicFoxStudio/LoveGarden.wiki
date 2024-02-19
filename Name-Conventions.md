@@ -22,7 +22,7 @@ This includes: objects, rooms, sprites, sequences, sounds, etc.
 | Shaders    | `shd_`   | `shd_effect`  |
 | Fonts      | `fnt_`   | `fnt_dialog`  |
 
-**Exception:** Global scripts that store many associated functions like `chatterbox_functions`, `input_functions`, etc.
+**Exception:** Global scripts that store many associated functions like `chatterbox_functions` and `input_functions` should end in `_functions` and not use `scr_` in the beggining.
 
 ### Variables
 
