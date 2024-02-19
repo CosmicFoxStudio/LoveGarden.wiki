@@ -94,6 +94,10 @@ These are animation objects that can be edited and played in the editor. They ca
 
 - `obj_ui_btn_parent`: Parent object for UI buttons, has some basic functionalities like hovering.
 
+- `obj_ui_controller`: Controls and instantiates all UI objects during the game. It should be present in all room scenes that are a location.
+
+- `obj_ui_plant_stages`: A cute flower that changes sprite based on the current daytime!
+
 ### HelpBox
 
 ### Lang Menu
