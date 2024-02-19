@@ -3,7 +3,7 @@ Love Garden is a 2D plant date simulator written in GameMaker. This repository c
 Coding experience with GML is required for development.
 That said...
 
-## Welcome to the LoveGarden Wiki!
+## Welcome to the Love Garden Wiki!
 
 Browse through the pages in this wiki to learn how each system was built and how to implement them.
 These pages are divided into sections, which you can visualize to the right.
