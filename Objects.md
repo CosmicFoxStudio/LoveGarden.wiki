@@ -44,7 +44,17 @@ These are objects that are instantiated only once and stay present even when the
 
 - `DEBUG_DRAWER`: Has all the logic of [Debug Mode](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Debug-Mode).
 
-- `obj_game`: The main object of the game. Carries all global variables and initializations.
+- `obj_game`: The main object of the game. It serves as a central hub for managing lots of things. 
+Some features include:
+  - **Localization**: It manages the loading of translated files based on the game language, ensuring that dialogue and text are displayed in the correct language.
+
+  - **Room and Navigation**: It handles room transitions, sets up camera views for each room, and tracks the current room and location within the game.
+
+  - **Chatterbox Dialogue**: It loads dialogue files dynamically or manually, initializes custom functions and variables for dialogue interactions, and manages dialogue transitions and interactions.
+
+  - **Game Controls**: It defines keybindings for different input modes (mouse, keyboard, gamepad) and provides instructions for game controls based on the input mode.
+
+  - **Camera**: It's responsible for setting up camera, viewports and resolution.
 
 - `obj_jukebox`: The object responsable for playing background music. Has functions to play/stop music and changes music depending on the room.
 
