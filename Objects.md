@@ -100,7 +100,17 @@ These are animation objects that can be edited and played in the editor. They ca
 
 ### Lang Menu
 
+- `obj_lang_menu`:
+
+- `obj_lang_btn`:
+
+- `obj_lang_selection`:
+
 ### Title Menu
+
+- `obj_title_button`:
+
+- `obj_title_menu_controller`:
 
 ## Utils Objects
 
