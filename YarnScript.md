@@ -7,9 +7,7 @@ One of Love Garden's most utilized libraries is Chatterbox, a GameMaker implemen
 
 ## Main Structure
 
-Every yarn file must end with `.yarn`.
-  
-The content of the file is filled with nodes.
+Every yarn file must end with `.yarn`. The content of the file is filled with nodes.
   
 Below is the template for a node:
 ```
