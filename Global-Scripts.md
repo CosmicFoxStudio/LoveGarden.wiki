@@ -4,18 +4,18 @@ These are scripts in the Scripts folder that have functions that are used by oth
 |-------------------------------|-----------------------------------------------------------------------------
 | `btn_functions`               | Functions to call when a button is pressed
 | `chatterbox_functions`        | Functions to call when using Chatterbox
-| `debug__functions`            | Description
+| `debug__functions`            | 
 | `draw_functions`              | Functions to help when drawing text
-| `game_functions`              | Description
-| `gender_inflection_functions` | Description
-| `helper_functions`            | Description
-| `input_functions`             | Description
-| `lang_functions`              | Description
+| `game_functions`              | 
+| `gender_inflection_functions` | 
+| `helper_functions`            | 
+| `input_functions`             | 
+| `lang_functions`              | 
 | `MACROS`                      | See [Macros](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Macros)
-| `menu_functions`              | Description
-| `save_load_functions`         | Description
-| `scr_enums`                   | Description
-| `scr_progress`                | Description
+| `menu_functions`              | 
+| `save_load_functions`         | 
+| `scr_enums`                   | All enumerators used in game
+| `scr_progress`                | Function to check the progress of the player
 | `scr_resolution`              | Description
 | `scr_wave`                    | Description
 | `scribble_functions`          | Description
