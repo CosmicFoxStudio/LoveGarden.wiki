@@ -72,8 +72,8 @@ These are animation objects that can be edited and played in the editor. They ca
 
 ## Utils Objects
 
-- `obj_announcement`:
+- `obj_announcement`: Use this object to make an announcement. It can be instantiated by using the function `MakeAnnouncement()`.
 
-- `obj_timer`:
+- `obj_timer`: A simple timer that can execute a function after it ends. It can be instantiated by using the function `ExecuteTimedAction()`. 
 
-- `obj_timer_transition`:
+- `obj_timer_transition`: A child of `obj_timer`. 
