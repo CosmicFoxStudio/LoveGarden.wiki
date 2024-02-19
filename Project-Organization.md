@@ -29,6 +29,19 @@ These are all the rooms that exist in the game project.
 | `rm_title`          | Special             | Title Screen room.
 | `rm_test`           | Special             | Room used for testing when debugging the game.
 
+## Locations and Sublocations
+
+Each scene room (except for `rm_dream`) represents a location that has sublocations. The following table shows each location and their corresponding sublocations:
+
+| Scene Room      | Location          | Sublocation 0  | Sublocation 1  | Sublocation 2
+|-----------------|-------------------|----------------|----------------|-----------------
+| `rm_dormitory`  | Dormitory         | Dormroom       | Dorm Hall      | Main Floor
+| `rm_boat`       | Boat              | Departure      | Arrival        | -
+| `rm_sciences`   | Sciences Dept     | Hall           | Classroom 1    | Classroom 2
+| `rm_central`    | Central Building  | Courtyard      | Restaurant     | -
+| `rm_gazebo`     | Gazebo            | Outside        | Inside         | -
+| `rm_lake`       | Lake              | Lake           | -              | -
+
 ## Layers
 
 ### Room Layer Order
