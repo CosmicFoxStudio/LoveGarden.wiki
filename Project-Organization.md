@@ -14,7 +14,7 @@ These are all the rooms that exist in the game project.
 | `rm_dream`          | Cutscene          | Used for the dream cutscene.                        
 | `rm_dormitory`      | Scene             | Used for scenes that take place in the **Dormitory**.  
 | `rm_boat`           | Scene             | Used for scenes that take place in the **Boat**. 
-| `rm_science `       | Scene             | Used for scenes that take place in the **Science Dept**.  
+| `rm_science`        | Scene             | Used for scenes that take place in the **Science Dept**.  
 | `rm_central`        | Scene             | Used for scenes that take place in the **Central Building**.  
 | `rm_gazebo`         | Scene             | Used for scenes that take place in the **Gazebo**.  
 | `rm_lake`           | Scene             | Used for scenes that take place in the **Lake**. 
