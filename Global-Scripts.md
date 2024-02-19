@@ -6,7 +6,7 @@ These are scripts in the Scripts folder that have functions that are used by oth
 | `chatterbox_functions`        | Functions to call when using Chatterbox
 | `debug__functions`            | 
 | `draw_functions`              | Functions to help when drawing text
-| `game_functions`              | 
+| `game_functions`              | General functions that are important for gameplay reasons
 | `gender_inflection_functions` | Functions that do gender inflection on text (PORTUGUESE ONLY)
 | `helper_functions`            | Functions that exist to make our life easier
 | `input_functions`             | 
