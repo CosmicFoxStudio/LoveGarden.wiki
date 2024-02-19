@@ -14,5 +14,5 @@ Assets, scripts and objects are organized in folders like this:
 | Sequences          | Animation objects like transitions                                                                                               |
 | Sounds             | All sound effects and music used in game                                                                                         |
 | Sprites            | All sprites used in game                                                                                                         |
-| UI                 | |
-| Utils Objects      | |
+| UI                 | Objects that are related to the User Interface                                                                                   |
+| Utils Objects      | Objects that have useful general purposes like a timer                                                                           |
