@@ -64,7 +64,6 @@ These are animation objects that can be edited and played in the editor. They ca
 
 - `sq_trans_bars`
 - `sq_trans_fade_black`
-- `sq_trans_fade_w`
 - `sq_trans_fade_white`
 
 ## UI
