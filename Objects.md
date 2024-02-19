@@ -58,6 +58,15 @@ These are objects that are instantiated only once and stay present even when the
 
 ## Sequences
 
+These are animation objects that can be edited and played in the editor. They can also be instantiated by code. This is a list with the subfolders and sequences that are in game.
+
+### Simple Transitions
+
+- `sq_trans_bars`
+- `sq_trans_fade_black`
+- `sq_trans_fade_w`
+- `sq_trans_fade_white`
+
 ## UI
 
 ## Utils Objects
