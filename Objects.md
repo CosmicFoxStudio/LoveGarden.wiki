@@ -50,8 +50,6 @@ These are objects that are instantiated only once and stay present even when the
 
 - `obj_transition`: Has the logic behind transitions that happen in the game.
 
-## Rooms
-
 ## Save&Load
 
 ## Scripts
