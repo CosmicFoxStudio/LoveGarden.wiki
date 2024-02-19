@@ -32,5 +32,4 @@ From the aforementioned, there are two main folders that contain various subfold
 | Dialogue System    | Objects and code used in the Dialogue System. The brain of this system is `obj_node_controller`.             |
 | Map                | Everything that makes the map system work.                                                                   |
 | Save&Load          | |
-| Stats              | Objects and code related to the Relationship System (status).                                                |
 | UI                 | |
