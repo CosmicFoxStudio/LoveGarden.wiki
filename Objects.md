@@ -68,7 +68,17 @@ These are animation objects that can be edited and played in the editor. They ca
 
 ## UI
 
-- ``: 
+### Config Menu
+
+- `obj_config_menu`: 
+
+### Game UI
+
+### HelpBox
+
+### Lang Menu
+
+### Title Menu
 
 ## Utils Objects
 
