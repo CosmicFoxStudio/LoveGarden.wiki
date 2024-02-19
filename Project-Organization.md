@@ -20,14 +20,14 @@ These are all the rooms that exist in the game project.
 | `rm_lake`           | Scene             | Used for scenes that take place in the **Lake**. 
 
 #### Special Rooms
-| Name              | Type                | Description                                     
-|-------------------|---------------------|-------------------------------------------------
-| `rm_template`       | Template          | Used as a template for the room scenes.                        
-| `rm_init`           | Special           | Special room used to initialize Persistent Objects.  
-| `rm_lang`           | Special           | For selecting the language that will be use throughout the game. 
-| `rm_file_selection` | Special           | Used to select the slot with saved data to be played.  
-| `rm_title`          | Special           | Title Screen room.
-| `rm_test`           | Special           | Room used for testing when debugging the game.
+| Name                | Type                | Description                                     
+|---------------------|---------------------|-------------------------------------------------
+| `rm_template`       | Template            | Used as a template for the room scenes.                        
+| `rm_init`           | Special             | Special room used to initialize Persistent Objects.  
+| `rm_lang`           | Special             | For selecting the language that will be use throughout the game. 
+| `rm_file_selection` | Special             | Used to select the slot with saved data to be played.  
+| `rm_title`          | Special             | Title Screen room.
+| `rm_test`           | Special             | Room used for testing when debugging the game.
 
 ### Room Layer Order
 All `Scene Rooms` mentioned above should have this order of layers, even if you don't use them all.
