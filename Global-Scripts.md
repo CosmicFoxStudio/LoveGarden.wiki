@@ -13,7 +13,7 @@ These are scripts in the Scripts folder that have functions that are used by oth
 | `lang_functions`              | Functions that help with localization and language
 | `MACROS`                      | See [Macros](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Macros)
 | `menu_functions`              | Functions used in the menu such as volume, resolution and configurations
-| `save_load_functions`         | 
+| `save_load_functions`         | Functions used in saving and loading the game
 | `scr_enums`                   | All enumerators used in game
 | `scr_progress`                | Function to check the progress of the player
 | `scr_resolution`              | Function to set resolution
