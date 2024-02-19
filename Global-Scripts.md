@@ -10,7 +10,7 @@ These are scripts in the Scripts folder that have functions that are used by oth
 | `gender_inflection_functions` | 
 | `helper_functions`            | 
 | `input_functions`             | 
-| `lang_functions`              | 
+| `lang_functions`              | Functions that help with localization and language
 | `MACROS`                      | See [Macros](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Macros)
 | `menu_functions`              | 
 | `save_load_functions`         | 
