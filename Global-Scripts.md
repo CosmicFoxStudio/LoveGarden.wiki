@@ -8,7 +8,7 @@ These are scripts in the Scripts folder that have functions that are used by oth
 | `draw_functions`              | Functions to help when drawing text
 | `game_functions`              | 
 | `gender_inflection_functions` | Functions that do gender inflection on text (PORTUGUESE ONLY)
-| `helper_functions`            | 
+| `helper_functions`            | Functions that exist to make our life easier
 | `input_functions`             | 
 | `lang_functions`              | Functions that help with localization and language
 | `MACROS`                      | See [Macros](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Macros)
