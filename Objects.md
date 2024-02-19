@@ -100,11 +100,11 @@ These are animation objects that can be edited and played in the editor. They ca
 
 ### Lang Menu
 
-- `obj_lang_menu`:
+- `obj_lang_menu`: 
 
-- `obj_lang_menu_btn`:
+- `obj_lang_menu_btn`: Buttons that appear in `rm_lang`. They can confirm or cancel the language choice.
 
-- `obj_lang_selection`:
+- `obj_lang_selection`: Selects the language from `obj_lang_menu` visually with a nice tweening effect.
 
 ### Title Menu
 
