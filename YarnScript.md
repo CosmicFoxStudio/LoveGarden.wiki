@@ -1,3 +1,10 @@
+Yarn is a language utilized in games like *Far From Noise*, *Knights and Bikes*, and *Night In The Woods*. It's crafted to be user-friendly for writers with minimal programming expertise.
+Yarn doesn't presuppose how a game exhibits dialogue or how players select responses, resulting in a versatile tool. 
+
+YarnScript has its own documentation, which you can access [here](https://v1.yarnspinner.dev/docs/tutorial).
+
+One of Love Garden's most utilized libraries is Chatterbox, a GameMaker implementation of the Yarn language. You can find more information about Chatterbox [here](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Chatterbox).
+
 ## Main Structure
 
 Every yarn file must end with `.yarn`.
