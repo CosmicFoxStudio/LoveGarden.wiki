@@ -52,6 +52,10 @@ These are objects that are instantiated only once and stay present even when the
 
 ## Save&Load
 
+- `obj_save_load`: This has the logic to create the screen in the `rm_file_selection` room.
+
+- `obj_save_slot`: The save slot that appears in the `rm_file_selection` room and all its logic.
+
 ## Sequences
 
 ## UI
