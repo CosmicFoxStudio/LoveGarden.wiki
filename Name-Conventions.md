@@ -1,4 +1,4 @@
-## Name Conventions
+## Name Conventions for Project Files
 
 ### Folders
 
