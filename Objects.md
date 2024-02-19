@@ -110,7 +110,7 @@ These are animation objects that can be edited and played in the editor. They ca
 
 - `obj_title_button`: Buttons that appear in `rm_title`, has some logic like hovering and changing `obj_title_menu_controller` choice.
 
-- `obj_title_menu_controller`: Instantiates and control the Main Menu in 'rm_title'.
+- `obj_title_menu_controller`: Instantiates and control the Main Menu in `rm_title`.
 
 ## Utils Objects
 
