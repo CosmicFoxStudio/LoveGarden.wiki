@@ -46,6 +46,8 @@ These are objects that are instantiated only once and stay present even when the
 
 - `obj_game`: The main object of the game. Carries all global variables and initializations.
 
+- `obj_jukebox`: The object responsable for playing background music. Has functions to play/stop music and changes music depending on the room.
+
 ## Rooms
 
 ## Save&Load
