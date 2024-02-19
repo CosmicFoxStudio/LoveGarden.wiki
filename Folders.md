@@ -11,7 +11,7 @@ Assets, scripts and objects are organized in folders like this:
 | Rooms              | All [rooms](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Project-Organization#rooms) used in the game                      |
 | Save&Load          | All logic and objects for the Save System                                                                                        |
 | Scripts            | Scripts that are not tied to objects, see [Global Scripts](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Global-Scripts)    |
-| Sequences          | |
+| Sequences          | Animation objects like transitions |
 | Sounds             | |
 | Sprites            | |
 | UI                 | |
