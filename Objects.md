@@ -98,8 +98,6 @@ These are animation objects that can be edited and played in the editor. They ca
 
 - `obj_ui_plant_stages`: A cute flower that changes sprite based on the current daytime!
 
-### HelpBox
-
 ### Lang Menu
 
 ### Title Menu
