@@ -4,7 +4,7 @@ Assets, scripts and objects are organized in folders like this:
 |--------------------|----------------------------------------------------------------------------------------------------------------------------------|
 | Cutscenes          | Everything that makes the cutscenes in game, each subfolder is a different cutscene                                              |
 | Dialogue System    | Objects and code used in the Dialogue System, the brain of this system is `obj_node_controller`                                  |
-| Fonts              | All the fonts used in the game                                                                                                   |
+| Fonts              | All fonts used in the game                                                                                                       |
 | Libraries          | Libraries used in the game: Chatterbox and Scribble                                                                              |
 | Map                | Everything that makes the map work                                                                                               |
 | Persistent Objects | Objects that are instantiated only once and stay present even when there is a room change                                        |
