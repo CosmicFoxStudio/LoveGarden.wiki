@@ -52,13 +52,7 @@ These are objects that are instantiated only once and stay present even when the
 
 ## Save&Load
 
-## Scripts
-
 ## Sequences
-
-## Sounds
-
-## Sprites
 
 ## UI
 
