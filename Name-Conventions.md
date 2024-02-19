@@ -1,5 +1,9 @@
 ## Name Conventions
 
+### Folders
+
+All folders must have a simple and clear name that represents what their contents are for.
+
 ### Assets
 
 All asset names should be written in `snake_case` and use prefixes.
