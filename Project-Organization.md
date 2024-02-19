@@ -53,11 +53,11 @@ The `Special Rooms` can have custom layer order.
 |------------------|-------------------|---------------------------------------------------------------|
 | Controllers      | Instances layer   | For controllers (persistent objects).                         |
 | Special          | Instances layer   | For specific temporary objects, such as `obj_announcement`.   |
+| Instances_Above  | Instances layer   | Highest depth for instances.                                  |
 | UI_Above         | Assets layer      | Highest depth for assets.                                     |
 | Stats            | Instances layer   |                                                               |
-| Instances_Above  | Instances layer   | Highest depth for instances.                                  |
-| UI_Mid           | Assets layer      |                                                               |
 | Instances_Mid    | Instances layer   |                                                               |
+| UI_Mid           | Assets layer      |                                                               |
 | Instances_Below  | Instances layer   | Lowest depth for instances.                                   |
 | UI_Below         | Assets layer      | Lowest depth for assets.                                      |
 | Background       | Background layer  | Special layer for placing the room background.                |
