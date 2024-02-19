@@ -8,7 +8,7 @@ These are all the rooms that exist in the game project.
 
 > **IMPORTANT:** For convenience, when making a new scenes room, duplicate `rm_template`.
 
-#### Scene Rooms
+### Scene Rooms
 | Name                | Type              | Description                                     
 |---------------------|-------------------|-------------------------------------------------
 | `rm_dream`          | Cutscene          | Used for the dream cutscene.                        
@@ -19,7 +19,7 @@ These are all the rooms that exist in the game project.
 | `rm_gazebo`         | Scene             | Used for scenes that take place in the **Gazebo**.  
 | `rm_lake`           | Scene             | Used for scenes that take place in the **Lake**. 
 
-#### Special Rooms
+### Special Rooms
 | Name                | Type                | Description                                     
 |---------------------|---------------------|-------------------------------------------------
 | `rm_template`       | Template            | Used as a template for the room scenes.                        
