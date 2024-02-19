@@ -7,7 +7,7 @@ These are scripts in the Scripts folder that have functions that are used by oth
 | `debug__functions`            | 
 | `draw_functions`              | Functions to help when drawing text
 | `game_functions`              | 
-| `gender_inflection_functions` | 
+| `gender_inflection_functions` | Functions that do gender inflection on text
 | `helper_functions`            | 
 | `input_functions`             | 
 | `lang_functions`              | Functions that help with localization and language
