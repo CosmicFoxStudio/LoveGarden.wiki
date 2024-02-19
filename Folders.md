@@ -9,7 +9,7 @@ Assets, scripts and objects are organized in folders like this:
 | Map                | Everything that makes the map work                                                                                               |
 | Persistent Objects | Objects that are instantiated only once and stay present even when there is a room change                                        |
 | Rooms              | All [rooms](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Project-Organization#rooms) used in the game                      |
-| Save&Load          | |
+| Save&Load          | All logic and objects for the Save System                                                                                        |
 | Scripts            | |
 | Sequences          | |
 | Sounds             | |
