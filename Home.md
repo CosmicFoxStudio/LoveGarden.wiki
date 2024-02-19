@@ -1,4 +1,4 @@
-Love Garden is a 2D plant date simulator written in GameMaker. This repository contains the alpha version of the game. 
+Love Garden is a 2D plant date simulator written in GameMaker. This repository contains the MVP version of the game. 
 
 Coding experience with GML is required for development.
 That said...
