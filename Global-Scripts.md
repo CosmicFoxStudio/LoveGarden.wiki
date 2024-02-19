@@ -9,7 +9,7 @@ These are scripts in the Scripts folder that have functions that are used by oth
 | `game_functions`              | General functions that are important for gameplay reasons
 | `gender_inflection_functions` | Functions that do gender inflection on text (PORTUGUESE ONLY)
 | `helper_functions`            | Functions that exist to make our life easier
-| `input_functions`             | 
+| `input_functions`             | Functions to use with the Input System
 | `lang_functions`              | Functions that help with localization and language
 | `MACROS`                      | See [Macros](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Macros)
 | `menu_functions`              | Functions used in the menu such as volume, resolution and configurations
