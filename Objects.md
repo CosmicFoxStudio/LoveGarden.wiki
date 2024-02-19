@@ -48,6 +48,8 @@ These are objects that are instantiated only once and stay present even when the
 
 - `obj_jukebox`: The object responsable for playing background music. Has functions to play/stop music and changes music depending on the room.
 
+- `obj_transition`: Has the logic behind transitions that happen in the game.
+
 ## Rooms
 
 ## Save&Load
