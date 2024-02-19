@@ -84,19 +84,15 @@ These are animation objects that can be edited and played in the editor. They ca
 
 ### Game UI
 
-- `obj_ui_btn_actions`: 
+- `obj_ui_btn_actions`: Shows how many actions the player has using global variables.
 
-- `obj_ui_btn_calendar`: 
+- `obj_ui_btn_calendar`: Shows the current day and daytime to the player using global variables.
 
-- `obj_ui_btn_close_menu`: 
+- `obj_ui_btn_config`: Child of `obj_ui_btn_parent`, opens Config Menu (that is not finished right now).
 
-- `obj_ui_btn_config`: 
+- `obj_ui_btn_map`: Child of `obj_ui_btn_parent`, opens the map (that doesn`t exist right now).
 
-- `obj_ui_btn_events`: 
-
-- `obj_ui_btn_map`: 
-
-- `obj_ui_btn_parent`: 
+- `obj_ui_btn_parent`: Parent object for UI buttons, has some basic functionalities like hovering.
 
 ### HelpBox
 
