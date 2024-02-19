@@ -102,7 +102,7 @@ These are animation objects that can be edited and played in the editor. They ca
 
 - `obj_lang_menu`:
 
-- `obj_lang_btn`:
+- `obj_lang_menu_btn`:
 
 - `obj_lang_selection`:
 
