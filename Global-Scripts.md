@@ -4,7 +4,7 @@ These are scripts in the Scripts folder that have functions that are used by oth
 |-------------------------------|-----------------------------------------------------------------------------
 | `btn_functions`               | Functions to call when a button is pressed
 | `chatterbox_functions`        | Functions to call when using Chatterbox
-| `debug__functions`            | Functions used in Debug Mode to help debugging
+| `debug_functions`            | Functions used in Debug Mode to help debugging
 | `draw_functions`              | Functions to help when drawing text
 | `game_functions`              | General functions that are important for gameplay reasons
 | `gender_inflection_functions` | Functions that do gender inflection on text (PORTUGUESE ONLY)
