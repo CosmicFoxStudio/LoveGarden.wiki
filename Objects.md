@@ -18,6 +18,8 @@ Here you can find a list of the objects that exist in game and a brief descripti
 
 - `obj_node_controller`: The brain of the Dialogue System, the place where the magic happens, here the `.yarn` files are read and the text and/or options are shown to the player.
 
+- `obj_textbox`: An object that has the textbox and some logic.
+
 ## Map
 
 - `obj_map_actions`: Shows how many actions the player has. This object is used only on the map.
@@ -81,6 +83,8 @@ These are animation objects that can be edited and played in the editor. They ca
 ### Config Menu
 
 - `obj_config_menu`: Has all the logic that makes the Config Menu work. It was programmed in a way that it`s easy to add new features to the Config Menu. Pretty crazy!
+
+- `obj_rect_menu`: Rectangle used as "button" to the elements in `obj_config_menu`.
 
 ### Game UI
 
