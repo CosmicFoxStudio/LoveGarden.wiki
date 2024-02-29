@@ -84,7 +84,7 @@ These are animation objects that can be edited and played in the editor. They ca
 
 - `obj_config_menu`: Has all the logic that makes the Config Menu work. It was programmed in a way that it`s easy to add new features to the Config Menu. Pretty crazy!
 
-- `obj_rect_menu`: Rectangle used as "button" to the elements in `obj_config_menu`.
+- `obj_rect_config`: Rectangle used as "button" to the elements in `obj_config_menu`.
 
 ### Game UI
 
