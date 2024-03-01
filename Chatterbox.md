@@ -86,10 +86,10 @@ Here's comprehensive list with all of them:
   - Return type: no return type
   - Note: This function is in the `save_load_functions` script
 
-- **ChangeRelationshipBar (NOT IMPLEMENTED YET)**
-  - Adds or removes hearts to romanceable characters relationship bars.
+- **ChangeRelationshipBar**
+  - Adds or removes hearts to romanceable characters relationship bars (and player for now).
   - Format: `<<changeRelationship("name", [value])>>`
-  - Parameters: (string) name of character, (int) number of hearts to add or remove
+  - Parameters: (string) name of character or "player", (int) number of hearts to add or remove
   - Return type: no return type
   - Note: The value is optional; if not specified, the default is to add 1 heart. Negative values can also be added.
 
