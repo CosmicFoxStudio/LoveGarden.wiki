@@ -10,3 +10,4 @@
 - Cosmic Fox logo before starting the game
 - Scene Pop Up
 - Dialogue System: Multiple characters on screen!
+- Chatterbox: new functions <<getPlace()>> and <<reward()>>
