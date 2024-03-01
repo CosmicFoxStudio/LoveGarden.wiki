@@ -93,10 +93,10 @@ Here's comprehensive list with all of them:
   - Return type: no return type
   - Note: The value is optional; if not specified, the default is to add 1 heart. Negative values can also be added.
 
-- **GetRelationshipBar (NOT IMPLEMENTED YET)**
-  - Checks relationship bars of romanceable characters.
+- **GetRelationshipBar**
+  - Checks relationship bars of romanceable characters (and player for now).
   - Format: `<<getRelationship("name")>>`
-  - Parameters: (string) name of character
+  - Parameters: (string) name of character or "player"
   - Return type: (int) value of a certain character's relationship bar
 
 - **NextDay**
