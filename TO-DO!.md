@@ -1,6 +1,5 @@
 - Transition System: Check timing when using <<bg()>>
 - New function: <<bg()>> + <<dialogueWait()>> + <<transition()>>
-- Update .yarn code using new initial node based on daytime
 - Add functionalities to Dialogue System
 - Map
 - Finish Config Menu
