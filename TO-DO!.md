@@ -5,7 +5,6 @@
 - Add functionalities to Dialogue System
 - Map
 - Finish Config Menu
-- Implement new Relationship and Action System (See on Wiki: 2 functions, rooms and map)
 - Audio System
 - Save System
 - Add tutorial
