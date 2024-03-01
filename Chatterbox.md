@@ -123,6 +123,8 @@ Here's comprehensive list with all of them:
   - Parameters: no parameters
   - Return type: no return type
 
+- **BackgroundWaitTransition (NOT IMPLEMENTED YET)**
+
 ## Flag Custom Functions
 - **FlagSet**
   - Change the value of a flag.
