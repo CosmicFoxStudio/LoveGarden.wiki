@@ -123,7 +123,11 @@ Here's comprehensive list with all of them:
   - Parameters: no parameters
   - Return type: no return type
 
-- **BackgroundWaitTransition (NOT IMPLEMENTED YET)**
+- **BackgroundWaitTransition**
+  - Change background using transition
+  - Format: `<<bgTransition(2)>>`
+  - Parameters: (int) background index to change
+  - Return type: no return type
 
 ## Flag Custom Functions
 - **FlagSet**
