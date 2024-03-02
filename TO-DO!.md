@@ -1,4 +1,3 @@
-- Transition System: Check timing when using <<bg()>>
 - Add functionalities to Dialogue System
 - Map
 - Finish Config Menu
