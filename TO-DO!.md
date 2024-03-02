@@ -1,5 +1,4 @@
 - Transition System: Check timing when using <<bg()>>
-- New function: <<bg()>> + <<dialogueWait()>> + <<transition()>>
 - Add functionalities to Dialogue System
 - Map
 - Finish Config Menu
