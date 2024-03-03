@@ -65,7 +65,7 @@ Here's comprehensive list with all of them:
   - Format: `<<shadow("maple")>>`
   - Parameters: (string) name of character to display silhouette
   - Return type: no return type
-  - Note: To leave the screen without a character, use: `<<chara("void")>>`
+  - Note: To leave the screen without a character, use: `<<shadow("void")>>`
 
 - **CharacterExpressionOnScreen**
   - Expression change (of the character on the screen).
