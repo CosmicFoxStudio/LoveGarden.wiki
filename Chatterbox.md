@@ -32,6 +32,7 @@ Here's comprehensive list with all of them:
   - Format: `<<addAction(-1)>>`
   - Parameters: (int) number of actions to add (positive or negative)
   - Return type: no return type
+  - Note: The value is optional; if not specified, the default is to add 1 action.
 
 - **RouteAssign**
   - Assigns a character route
