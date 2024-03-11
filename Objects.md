@@ -102,6 +102,16 @@ These are animation objects that can be edited and played in the editor. They ca
 
 - `obj_ui_plant_stages`: A cute flower that changes sprite based on the current daytime!
 
+### Input Menu
+
+- `obj_button`: Has the logic of the buttons used in `rm_input`. It is a parent object with the functions to check hovering, selection, draw and update button text
+
+- `obj_input_menu`: Has the logic of choosing a input mode in `rm_input`. It instantiates the UI elements that are necessary for this action.
+
+- `obj_keyboard_btn`: Button that appear in `rm_input`. It does the selection of the keyboard input option.
+
+- `obj_mouse_btn`: Button that appear in `rm_input`. It does the selection of the mouse input option.
+
 ### Lang Menu
 
 - `obj_lang_menu`: Has the logic of choosing a language in `rm_lang`. It instantiates the UI elements that are necessary for this action.
