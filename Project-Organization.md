@@ -24,7 +24,6 @@ These are all the rooms that exist in the game project.
 |---------------------|---------------------|-------------------------------------------------
 | `rm_template`       | Template            | Used as a template for the room scenes.                        
 | `rm_init`           | Special             | Special room used to initialize Persistent Objects.  
-| `rm_input`          | Special             | For selecting the input mode that will be use throughout the game.
 | `rm_lang`           | Special             | For selecting the language that will be use throughout the game. 
 | `rm_file_selection` | Special             | Used to select the slot with saved data to be played.  
 | `rm_title`          | Special             | Title Screen room.
