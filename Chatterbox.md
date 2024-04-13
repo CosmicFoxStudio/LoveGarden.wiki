@@ -60,6 +60,7 @@ Here's comprehensive list with all of them:
   - Return type: no return type
   - Note: To leave a position without a character, use: `<<chara("void", position)>>`
   - Note 2: Always use the lowest position number when adding a character (1 character: position 0, 2 characters: positions 0 and 1, etc.)
+  - Note 3: You can omit the position parameter when using only one character on screen, the default value is 0.
 
 - **CharacterExpressionOnScreen**
   - Expression change (of one character on the screen in a position).
@@ -67,6 +68,7 @@ Here's comprehensive list with all of them:
   - Parameters: (int) number of the expression, (int) position on screen
   - Return type: no return type
   - Note: See the number of each expression in the Expression Guide.
+  - Note 2: You can omit the position parameter when using only one character on screen, the default value is 0.
 
 - **DialogueWait**
   - Makes the Chatterbox wait for X seconds. Good to use with: transitions, animations, cutscenes, waiting for a long sound to play, etc.
