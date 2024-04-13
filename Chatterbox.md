@@ -130,6 +130,12 @@ Here's comprehensive list with all of them:
   - Parameters: (int) background index to change
   - Return type: no return type
 
+- **GetCurrentPlace**
+  - Get current place
+  - Format: `<<getPlace()>>`
+  - Parameters: no parameters
+  - Return type: (string) name of place
+
 ## Flag Custom Functions
 - **FlagSet**
   - Change the value of a flag.
