@@ -54,23 +54,17 @@ Here's comprehensive list with all of them:
   - Note: Not often used except for quick background changes or specific animations.
 
 - **CharacterOnScreen**
-  - Change character currently displayed on screen Currently only supports one character at a time.
-  - Format: `<<chara("maple")>>`
-  - Parameters: (string) name of character to display
+  - Change character currently displayed on screen in a certain position.
+  - Format: `<<chara("maple", 0)>>`
+  - Parameters: (string) name of character to display, (int) position on screen
   - Return type: no return type
-  - Note: To leave the screen without a character, use: `<<chara("void")>>`
-
-- **CharacterShadowOnScreen**
-  - Change character silhouette currently displayed on screen. Currently only supports one character at a time. Setting a silhouette removes a character that is currently on screen and vice versa.
-  - Format: `<<shadow("maple")>>`
-  - Parameters: (string) name of character to display silhouette
-  - Return type: no return type
-  - Note: To leave the screen without a character, use: `<<shadow("void")>>`
+  - Note: To leave a position without a character, use: `<<chara("void", position)>>`
+  - Note 2: Always use the lowest position number when adding a character (1 character: position 0, 2 characters: positions 0 and 1, etc.)
 
 - **CharacterExpressionOnScreen**
-  - Expression change (of the character on the screen).
-  - Format: `<<emotion(2)>>`
-  - Parameters: (int) number of the expression
+  - Expression change (of one character on the screen in a position).
+  - Format: `<<emotion(2, 1)>>`
+  - Parameters: (int) number of the expression, (int) position on screen
   - Return type: no return type
   - Note: See the number of each expression in the Expression Guide.
 
