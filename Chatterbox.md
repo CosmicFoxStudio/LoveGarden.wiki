@@ -54,7 +54,7 @@ Here's comprehensive list with all of them:
   - Note: Not often used except for quick background changes or specific animations.
 
 - **CharacterOnScreen**
-  - Change character currently displayed on screen in a certain position.
+  - Change character currently displayed on screen in a certain position. Supports 3 characters on screen at the same time.
   - Format: `<<chara("maple", 0)>>`
   - Parameters: (string) name of character to display, (int) position on screen
   - Return type: no return type
