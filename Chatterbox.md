@@ -132,6 +132,18 @@ Here's comprehensive list with all of them:
   - Parameters: no parameters
   - Return type: (string) name of place
 
+- **JukeboxPlayMusicFromString**
+  - Play Music
+  - Format: `<<playMusic("music_name")>>`
+  - Parameters: (string) name of music
+  - Return type: no return type
+
+- **JukeboxPlaySFXFromString**
+  - Play SFX
+  - Format: `<<playSFX("SFX_name")>>`
+  - Parameters: (string) name of SFX
+  - Return type: no return type
+
 ## Flag Custom Functions
 - **FlagSet**
   - Change the value of a flag.
