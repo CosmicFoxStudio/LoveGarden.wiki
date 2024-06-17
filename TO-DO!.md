@@ -1,2 +1,4 @@
 - Implement Config Menu Phone UI
 - Map and Action System
+- Dialogue system: Implement text log
+- Add VFX to dialogue system
