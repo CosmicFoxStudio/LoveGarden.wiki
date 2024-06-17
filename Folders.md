@@ -8,7 +8,7 @@ In the root of the project, you'll find the following folders:
 | Folder                      | Description                                                                                            |                      
 |-----------------------------|--------------------------------------------------------------------------------------------------------|
 | Persistent Objects          | Game managers.                                                                                         | 
-| Persistent Objects          | All purpose objects that aren't [persistent](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instance_Variables/persistent.htm).                                                                   |                               
+| General Objects             | All purpose objects that aren't [persistent](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instance_Variables/persistent.htm).                                                                   |                               
 | Scripts                     | For scripts not tied to objects, see [Global Scripts](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Global-Scripts).|                                                                 
 | Rooms                       | All the game [rooms](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Project-Organization#rooms).   |                                                                
 | Systems                     | Contains subfolders for the various game systems.                                                      |
