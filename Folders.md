@@ -1,18 +1,37 @@
-Assets, scripts and objects are organized in folders like this:
+Assets, scripts and objects are all organized inside specific folders.
 
-| Folder             | Description                                                                                                                      |
-|--------------------|----------------------------------------------------------------------------------------------------------------------------------|
-| Cutscenes          | Everything that makes the cutscenes in game, each subfolder is a different cutscene                                              |
-| Dialogue System    | Objects and code used in the Dialogue System, the brain of this system is `obj_node_controller`                                  |
-| Fonts              | All fonts used in the game                                                                                                       |
-| Libraries          | Libraries used in the game: Chatterbox and Scribble                                                                              |
-| Map                | Everything that makes the map work                                                                                               |
-| Persistent Objects | Objects that are instantiated only once and stay present even when there is a room change                                        |
-| Rooms              | All [rooms](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Project-Organization#rooms) used in the game                      |
-| Save&Load          | All logic and objects for the Save System                                                                                        |
-| Scripts            | Scripts that are not tied to objects, see [Global Scripts](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Global-Scripts)    |
-| Sequences          | Animation objects like transitions                                                                                               |
-| Sounds             | All sound effects and music used in game                                                                                         |
-| Sprites            | All sprites used in game                                                                                                         |
-| UI                 | Objects that are related to the User Interface                                                                                   |
-| Utils Objects      | Objects that have useful general purposes like a timer                                                                           |
+### Folder Structure
+
+#### Root
+In the root of the project, you'll find the following folders: 
+
+| Folder                      | Description                                                                                            |                      
+|-----------------------------|--------------------------------------------------------------------------------------------------------|
+| Persistent Objects          | Game managers.                                                                                         | 
+| Persistent Objects          | All purpose objects that aren't [persistent](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instance_Variables/persistent.htm).                                                                   |                               
+| Scripts                     | For scripts not tied to objects, see [Global Scripts](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Global-Scripts).|                                                                 
+| Rooms                       | All the game [rooms](https://github.com/CosmicFoxStudio/LoveGarden/wiki/Project-Organization#rooms).   |                                                                
+| Systems                     | Contains subfolders for the various game systems.                                                      |
+| Assets                      | Contains subfolders for the various game assets.                                                       |               
+| Libraries                   | Libraries used in the game: Chatterbox and Scribble.                                                   |                                          
+
+
+From the aforementioned, there are two main folders that contain various subfolders: Assets & Systems.
+
+#### Assets 
+| Folder             | Description                                                                                                  
+|--------------------|--------------------------------------------------------------------------------------------------------------|
+| Fonts              | All the fonts used in the game.|
+| Sprites            | For all textures.|
+| Sequences          | Sequences are a collection of objects that can be animated together. Read more about them [here](https://manual.gamemaker.io/monthly/en/index.htm#t=Quick_Start_Guide%2FSequences.htm).|
+| Sounds             | All audio files go here (e.g. music, sound effects).|
+
+#### Systems
+
+| Folder             | Description                                                                        
+|--------------------|--------------------------------------------------------------------------------------------------------------|
+| Cutscenes          | Everything that makes the cutscenes in game, each subfolder is a different cutscene                          |
+| Dialogue System    | Objects and code used in the Dialogue System, the brain of this system is `obj_node_controller`              |
+| Map                | Everything that makes the map work.                                                                          |
+| Save&Load          | Objects related to the save and load functionalities.                                                        |
+| UI                 | A folder that contain various subfolders related to UI systems.                                              |
